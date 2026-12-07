@@ -1,4 +1,4 @@
-# HMSMI: Hybrid Multi-Scale Swin-Mamba Integration Network
+# HMSMI: An Efficient Hybrid Multi-cross-scale Swin-Mamba Integration Network for Hyperspectral Image Classification
 
 ## Overview
 
@@ -27,8 +27,7 @@ experiments:
 -   **Pavia University (PU):**\
     https://www.kaggle.com/datasets/syamkakarla/pavia-university-hsi
 
-Indian Pines (IP) is also used in the experiments. A dataset download
-link is not included in this README.
+Indian Pines (IP) files are attached in the data folder..
 
 ## Evaluation
 
