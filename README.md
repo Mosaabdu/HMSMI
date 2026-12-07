@@ -11,8 +11,8 @@ cross-scale feature interaction and Scale-Aware Adaptive Aggregation
 
 HMSMI is evaluated on four HSI datasets:
 
--   **Indian Pines (IP)**
 -   **Pavia University (PU)**
+-   **Indian Pines (IP)**
 -   **QUH-PA**
 -   **QUH-TDW**
 
@@ -21,13 +21,15 @@ HMSMI is evaluated on four HSI datasets:
 The following links provide access to the datasets used in the
 experiments:
 
+-   **Pavia University (PU):**\
+    https://www.kaggle.com/datasets/syamkakarla/pavia-university-hsi
+    
+-   **Indian Pines (IP):**\
+    IP files are attached in the data folder.
+    
 -   **Qingdao hyperspectral datasets (QUH-PA and QUH-TDW):**\
     https://github.com/RsAI-lab/QUH-classification-dataset
 
--   **Pavia University (PU):**\
-    https://www.kaggle.com/datasets/syamkakarla/pavia-university-hsi
-
-Indian Pines (IP) files are attached in the data folder..
 
 ## Evaluation
 
