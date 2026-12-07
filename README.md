@@ -22,7 +22,7 @@ The following links provide access to the datasets used in the
 experiments:
 
 -   **Pavia University (PU):**\
-    https://www.kaggle.com/datasets/syamkakarla/pavia-university-hsi
+    https://drive.google.com/drive/folders/1S4EA8m6S2Nbr5oAMjib9dpuLUwoSAQK_?usp=sharing
     
 -   **Indian Pines (IP):**\
     IP files are attached in the data folder.
