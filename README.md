@@ -37,4 +37,7 @@ The framework is evaluated on all four datasets to assess its
 effectiveness for hyperspectral image classification under different
 imaging conditions.
 
-## Dataset Sources
+
+## Availability
+
+The full implementation of HMSMI will be made available after the paper is accepted. Stay tuned for updates! 
