@@ -20,12 +20,9 @@ HMSMI is evaluated on four HSI datasets:
 
 The following links provide access to the datasets used in the
 experiments:
-
--   **Pavia University (PU):**\
-    https://drive.google.com/drive/folders/1S4EA8m6S2Nbr5oAMjib9dpuLUwoSAQK_?usp=sharing
     
--   **Indian Pines (IP):**\
-    IP files are attached in the data folder.
+-   **Pavia University (PU) and Indian Pines (IP):**\
+    PU and IP files are attached in the data folder.
     
 -   **Qingdao hyperspectral datasets (QUH-PA and QUH-TDW):**\
     https://github.com/RsAI-lab/QUH-classification-dataset
