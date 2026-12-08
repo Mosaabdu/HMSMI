@@ -38,4 +38,4 @@ effectiveness for hyperspectral image classification under different
 imaging conditions.
 
 
-# The full implementation of HMSMI will be made available after the paper is accepted. Stay tuned for updates!
+## The full implementation of HMSMI will be made available after the paper is accepted. Stay tuned for updates!
